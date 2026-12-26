@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Financial Reporting Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.3" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Animated Orbs (Background Layer) -->
+  <circle cx="220" cy="100" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="100;140;100" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="960" cy="220" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;900;960" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="220;170;220" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Animated Financial Trend Line (Background Layer, positioned below text) -->
+  <path d="M 60 275 Q 200 250 320 262 T 580 238 T 840 248 T 1140 210"
+        fill="none" stroke="url(#lineGrad)" stroke-width="2.5" stroke-dasharray="1200" stroke-dashoffset="1200">
+    <animate attributeName="stroke-dashoffset" values="1200;0" dur="3.5s" fill="freeze" />
+  </path>
+
+  <!-- Pulsing Data Nodes -->
+  <circle cx="320" cy="262" r="4" fill="#38bdf8">
+    <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="580" cy="238" r="4" fill="#34d399">
+    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="840" cy="248" r="4" fill="#a78bfa">
+    <animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Foreground Title & Subtitle (Guaranteed unobstructed) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="132" font-size="46" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Financial Reporting
+    </text>
+    <text x="600" y="176" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms, BI-as-Code &amp; Open-Source Accounting Suites
+    </text>
+  </g>
+</svg>
