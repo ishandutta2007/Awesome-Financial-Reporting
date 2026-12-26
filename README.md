@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Reporting](https://xero.com)**  
-
-  Cloud accounting reporting suite featuring customizable Profit & Loss, Balance Sheet, Cash Summary, budget variance tracking, and real-time advisor collaboration.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial reporting solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial reporting software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally.
-
-
-
-- **[Intuit QuickBooks Online Reporting](https://intuit.com)**  
-
-  Built-in cloud financial reporting and Spreadsheet Sync engine generating P&L, Balance Sheet, Statement of Cash Flows, AR/AP aging, and live Excel-linked management reports.
-
-
-
-- **[Sage Intacct Reporting](https://sage.com)**  
-
-  Cloud financial management and multi-dimensional General Ledger reporting platform delivering continuous multi-entity consolidation, custom report writers, and real-time CFO dashboards.
-
-
-
-- **[Microsoft Power BI](https://microsoft.com)**  
-
-  Enterprise Business Intelligence platform offering DAX financial modeling, Power Query ETL, paginated financial statements, and live Analyze-in-Excel connectivity.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power BI](https://microsoft.com)** | Enterprise Business Intelligence platform offering DAX financial modeling, Power Query ETL, paginated financial statements, and live Analyze-in-Excel connectivity. | **$14/user/month** (Power BI Pro, billed annually); PPU from $24/user/month | **Free forever (Power BI Desktop / Free):** $0/month; 1 GB dataset size limit per workspace, personal use only, no cloud sharing or collaboration | **~$3.41T–$3.47T** market cap (~$331.84B annual revenue) |
+| **[Intuit QuickBooks Online Reporting](https://intuit.com)** | Built-in cloud financial reporting and Spreadsheet Sync engine generating P&L, Balance Sheet, Statement of Cash Flows, AR/AP aging, and live Excel-linked management reports. | **$20/month** (Solopreneur) / **$38/month** (Simple Start, 1 user) | **Free forever (QuickBooks Free):** $0/month for solopreneurs with strict monthly invoice/estimate caps and 1 bank account; **30-day free trial** on paid plans (credit card required) | **~$75B** market cap (~$21.45B annual revenue) |
+| **[Sage Intacct Reporting](https://sage.com)** | Cloud financial management and multi-dimensional General Ledger reporting platform delivering continuous multi-entity consolidation, custom report writers, and real-time CFO dashboards. | **~$9,000–$11,000/year** (core financial management, 1 user; mid-market avg. $15k–$35k+/yr) | **No free tier or self-serve free trial:** Evaluation is strictly via scheduled live product demos and custom-scoped consultations | **~$13.4B** market cap (~£2.78B annual revenue) |
+| **[Xero Reporting](https://xero.com)** | Cloud accounting reporting suite featuring customizable Profit & Loss, Balance Sheet, Cash Summary, budget variance tracking, and real-time advisor collaboration. | **Early / Starter plan** (varies by region, e.g., ~$15–$20/month; capped at 20 invoices/quotes & 5 bills/mo) | **30-day free trial** (no credit card required); full feature access with live bank feeds and unlimited users during trial; no permanent free tier | **~A$14.2B–A$14.7B** market cap (~NZ$2.1B / US$1.2B+ annual revenue) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial reporting solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models. | **~$6,000–$24,000/year** (entry-level/small teams; mid-market avg. $35k–$80k+/yr + $10k–$50k onboarding) | **No free tier or free trial:** Evaluation is handled exclusively via customized sales demos | **~$550M** valuation (~$92M est. ARR) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally. | **$40/developer/month** + $0.10/CCU ($99/mo minimum on Starter plan) | **Free forever tier:** $0/month; limited to up to 2 single-instance deployments and a capped monthly AI token allowance | **~$100M–$250M** est. valuation (~$8M–$11.5M est. ARR) |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial reporting software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards. | **$10,000/year** (SMB Starter) / **$50/month** (Advisor wholesale Controller Essentials) | **No free tier or free trial:** Evaluation requires a scheduled sales demo and guided onboarding | **$128M** valuation (Series B) |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports. | **$23/month** (Standard/Essential plan; scales to $95+/month) | **14-day free trial** (no credit card required); also offers a limited free tier with entity and feature caps | **Up to US$70M** acquisition valuation (acquired by Xero) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | **$59/month** (Fathom Pro Starter, 1 company) / **$67/month** (Portfolio, up to 100 companies) | **14-day free trial** with full feature access using live accounting data or a pre-loaded demo company; no permanent free tier | **~$13M** est. annual revenue (PE-backed, acquired 2022) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs. | **$75/month** (Business plan, 1 organization) / **$295–$349/month** (Advisor Starter, up to 10 orgs) | **14-day free trial** (no credit card required) with access to core Reporting, Forecasting, and Dashboards; no permanent free tier | **~$10.7M** est. ARR |
 
 
 
